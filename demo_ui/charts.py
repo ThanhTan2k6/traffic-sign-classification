@@ -15,9 +15,6 @@ from demo_ui.constants import CLASS_METADATA
 MODEL_STYLE_MAP = {
     "Enhanced LeNet-5 (Đề xuất)": {"color": "#38BDF8", "symbol": "star", "size": 15},
     "Color + HOG + SVM (S3)": {"color": "#F59E0B", "symbol": "diamond", "size": 12},
-    "Classical LeNet-5 (Baseline)": {"color": "#94A3B8", "symbol": "square", "size": 11},
-    "MobileNetV3-Small": {"color": "#10B981", "symbol": "triangle-up", "size": 12},
-    "ResNet-18": {"color": "#A78BFA", "symbol": "circle", "size": 12},
 }
 
 
@@ -124,7 +121,7 @@ def build_tradeoff_scatter(df_roi: pd.DataFrame):
         ),
         xaxis=dict(
             title=dict(text="Độ trễ suy luận (ms) — càng thấp càng tốt", font=dict(size=12, color="#CBD5E1")),
-            range=[0.0, 4.75],
+            range=[0.0, 3.2],
             dtick=0.5,
             showgrid=True,
             gridcolor="rgba(148, 163, 184, 0.14)",
